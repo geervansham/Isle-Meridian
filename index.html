@@ -1,96 +1,267 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Isle & Meridian | Indian Ocean Stays</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia & Co. | Fine Sculptural Jewelry</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
-<body class="home-bg">
 
-  <nav class="navbar">
-    <a href="index.html" class="logo">Isle & Meridian</a>
-    <div class="nav-links">
-      <a href="index.html" class="active-link">Directory</a>
-      <a href="about.html">Journal</a>
-      <a href="contact.html">Inquire</a>
-    </div>
-  </nav>
+<body>
 
-  <main class="hero-container">
-    <div class="hero-content">
-      <span class="eyebrow">INDIAN OCEAN ARCHITECTURAL & COASTAL STAYS</span>
-      <h1 class="hero-title">CURATED SANCTUARIES OF THE SOUTH</h1>
-      <p class="hero-subtitle">
-        A field directory of timber pavilions, volcanic cliffside retreats, and restored heritage 
-        homes across Mauritius, Rodrigues, Réunion, and Seychelles. Filter by island or architectural 
-        setting to plan your next quiet escape.
-      </p>
+<div class="top-marquee">
+    <span>COMPLIMENTARY INSURED DELIVERY ACROSS MAURITIUS &nbsp;•&nbsp; RECYCLED 18K GOLD VERMEIL & STERLING SILVER &nbsp;•&nbsp; PRIVATE SALON VIEWINGS IN PORT LOUIS</span>
+</div>
 
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Search Mauritius, timber, coastal, Rodrigues..." onkeyup="filterStays()">
-        <button onclick="filterStays()" class="btn-search">Search</button>
-        <button onclick="resetFilters()" class="btn-clear">Reset</button>
-      </div>
-
-      <div class="filter-pills">
-        <button class="pill active-pill" onclick="setCategory('all', this)">All Stays</button>
-        <button class="pill" onclick="setCategory('Mauritius', this)">Mauritius</button>
-        <button class="pill" onclick="setCategory('Rodrigues', this)">Rodrigues</button>
-        <button class="pill" onclick="setCategory('Réunion', this)">Réunion</button>
-        <button class="pill" onclick="setCategory('Seychelles', this)">Seychelles</button>
-      </div>
-    </div>
-
-    <div id="results" class="results-grid container"></div>
-  </main>
-
-  <div id="stayModal" class="modal-overlay" onclick="closeModalOnBg(event)">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal()">Close</button>
-      <img id="modalImg" src="" alt="Stay Preview">
-      <div class="modal-body">
-        <span id="modalLocation" class="card-tag"></span>
-        <h2 id="modalTitle"></h2>
-        <p id="modalDesc"></p>
-
-        <div class="modal-specs">
-          <div>
-            <strong>Architecture</strong>
-            <span id="modalStyle"></span>
-          </div>
-          <div>
-            <strong>Best Season</strong>
-            <span id="modalSeason"></span>
-          </div>
-          <div>
-            <strong>Nightly Rate</strong>
-            <span id="modalRateDisplay"></span>
-          </div>
+<header>
+    <div class="header-inner">
+        <div class="logo-area">
+            <span class="brand-kicker">MAISON DE JOAILLERIE • EST. 2026</span>
+            <h1 class="site-title">Aurelia & Co.</h1>
         </div>
 
-        <div class="rate-calculator">
-          <label for="nightsInput">Estimate Stay Cost (Nights):</label>
-          <div class="calc-row">
-            <input type="number" id="nightsInput" value="3" min="1" max="30" oninput="calculateStayTotal()">
-            <span id="totalCostOutput">Total: $0</span>
-          </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="atelier.html">Atelier & Bespoke</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="full-span-main">
+
+    <section class="banner">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1800&auto=format&fit=crop" alt="Sculptural Gold and Pearl Jewelry">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-text">
+            <span class="banner-badge">EDITION IV — THE RELIC SERIES</span>
+            <h2 class="banner-quote">
+                Sculpted Light &<br>Modern Heirlooms
+            </h2>
+
+            <p class="banner-description">
+                Step inside Aurelia & Co., where bold architectural silhouettes meet centuries-old 
+                goldsmithing traditions. Forged in small batches from recycled precious metals, 
+                baroque pearls, and vivid gemstones—each creation is designed to carry history on skin.
+            </p>
+
+            <div class="banner-actions">
+                <a href="collections.html" class="banner-btn primary-teal-btn">Read the 12 Historical Stories</a>
+                <a href="#lookbook" class="banner-btn secondary-cream-btn">Browse Polaroid Index</a>
+            </div>
         </div>
 
-        <a href="contact.html" class="btn-submit modal-cta">Request Availability</a>
-      </div>
-    </div>
-  </div>
+        <div class="banner-side-stamp">
+            <span>PORT LOUIS</span>
+            <span class="stamp-divider"></span>
+            <span>ARCHIVE 01—12</span>
+        </div>
+    </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>Isle & Meridian — Indian Ocean Field Directory</span>
-      <span>Made by Sham Geervan</span>
+    <section id="lookbook" class="collection-header">
+        <div class="header-deco-line"></div>
+        <div class="header-center-copy">
+            <span class="section-tag">SEASONAL LOOKBOOK</span>
+            <h2>The Twelve-Piece Polaroid Index</h2>
+            <p>Each frame captures a distinct silhouette from our current vault. Open the Collections ledger to uncover the historical inspiration behind every piece.</p>
+        </div>
+        <div class="header-deco-line"></div>
+    </section>
+
+    <section class="polaroid-grid">
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/58/0c/4f/580c4fb5da32f1cf287a3e81e20ea60b.jpg" alt="Solstice Signet Ring">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 01</span>
+                <span class="item-price">Rs 8,500</span>
+            </div>
+            <h3>Solstice Signet Ring</h3>
+            <p>Hand-carved 18k gold vermeil band with a brushed satin bezel inspired by Roman wax-seal rings.</p>
+            <a href="collections.html#item-01" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/736x/a8/89/6a/a8896a84d78c4f1f6f75d090d365aa82.jpg" alt="Lumen Pearl Choker">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 02</span>
+                <span class="item-price">Rs 11,200</span>
+            </div>
+            <h3>Lumen Pearl Choker</h3>
+            <p>Irregular baroque pearls knotted on pure silk cord and finished with a moss-enamel box clasp.</p>
+            <a href="collections.html#item-02" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/736x/e8/ef/49/e8ef495c89aed0180480cd75b82299ff.jpg" alt="Cassia Cuff Bracelet">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 03</span>
+                <span class="item-price">Rs 9,800</span>
+            </div>
+            <h3>Cassia Cuff Bracelet</h3>
+            <p>Fluid, open-form hammered cuff shaped on a steel anvil for balanced, sculptural wrist weight.</p>
+            <a href="collections.html#item-03" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/33/2a/d5/332ad5c929cfaa637277b6d924e3f7c7.jpg" alt="Vesper Drop Earrings">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 04</span>
+                <span class="item-price">Rs 7,400</span>
+            </div>
+            <h3>Vesper Drop Earrings</h3>
+            <p>Molten teardrop pendants engineered with hollow chambers to catch evening light without heaviness.</p>
+            <a href="collections.html#item-04" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/e5/9b/d8/e59bd898495e4c3cf702e12b5a31624d.jpg" alt="Celeste Tennis Band">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 05</span>
+                <span class="item-price">Rs 14,900</span>
+            </div>
+            <h3>Celeste Tennis Band</h3>
+            <p>Flush bezel-set white sapphires arranged in a continuous channel for crisp architectural brilliance.</p>
+            <a href="collections.html#item-05" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/9c/c4/78/9cc478f95406e0f5074f775a5ca0ddd1.jpg" alt="Onda Herringbone Chain">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 06</span>
+                <span class="item-price">Rs 9,100</span>
+            </div>
+            <h3>Onda Herringbone Chain</h3>
+            <p>Liquid-smooth woven flat-link collar designed to drape seamlessly across the collarbone.</p>
+            <a href="collections.html#item-06" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/01/b4/7d/01b47d0ec4d90b10bc81ec8743bb56ef.jpg" alt="Lagoon Malachite Studs">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 07</span>
+                <span class="item-price">Rs 6,800</span>
+            </div>
+            <h3>Lagoon Malachite Studs</h3>
+            <p>Cabochon-cut moss-green malachite stones framed in high-polish gold for vivid mineral contrast.</p>
+            <a href="collections.html#item-07" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/9f/dd/57/9fdd578337dc3044068d6e29dd995e61.jpg" alt="Marais Link Bracelet">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 08</span>
+                <span class="item-price">Rs 10,500</span>
+            </div>
+            <h3>Marais Link Bracelet</h3>
+            <p>Oversized interlocking oval links joined by a hand-filed T-bar clasp that doubles as a centerpiece.</p>
+            <a href="collections.html#item-08" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/96/4c/0a/964c0a932ac0bce71fbe3f70fb8fdc47.jpg" alt="Sora Astrolabe Pendant">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 09</span>
+                <span class="item-price">Rs 12,000</span>
+            </div>
+            <h3>Sora Astrolabe Pendant</h3>
+            <p>Die-struck celestial coin suspended from a Venetian box chain, modeled after 17th-century star charts.</p>
+            <a href="collections.html#item-09" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/59/ca/a9/59caa9f3b279c604628c04d96023a228.jpg" alt="Kira Sculpted Hoops">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 10</span>
+                <span class="item-price">Rs 8,200</span>
+            </div>
+            <h3>Kira Sculpted Hoops</h3>
+            <p>Tapered crescent hoops engineered with invisible hinge posts for bold silhouette and effortless wear.</p>
+            <a href="collections.html#item-10" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/736x/c9/89/cf/c989cf67b586e2b1489c18ea89ba0d91.jpg" alt="Iris Quartz Ring">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 11</span>
+                <span class="item-price">Rs 13,500</span>
+            </div>
+            <h3>Iris Quartz Ring</h3>
+            <p>Emerald-cut violet amethyst mounted east-west across a split architectural gallery.</p>
+            <a href="collections.html#item-11" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+        <article class="polaroid-card">
+            <div class="image-container">
+                <img src="https://i.pinimg.com/1200x/6a/85/b7/6a85b77a9afbfb883887591eb8881b61.jpg" alt="Atelier Keepsake Valet">
+            </div>
+            <div class="polaroid-meta">
+                <span class="item-no">RELIC NO. 12</span>
+                <span class="item-price">Rs 6,200</span>
+            </div>
+            <h3>Atelier Keepsake Valet</h3>
+            <p>Suede-lined iris and old-lace jewelry folio fitted with brass snap bars and anti-tarnish pockets.</p>
+            <a href="collections.html#item-12" class="card-story-link">Explore Origin Story →</a>
+        </article>
+
+    </section>
+
+    <section class="editorial-strip">
+        <div class="strip-content">
+            <span class="section-tag">GOLDSMITHING ETHOS</span>
+            <h2>Forged to Outlive Fleeting Trends</h2>
+            <p>
+                Every Aurelia & Co. edition is lost-wax cast in small runs using 100% recycled precious 
+                metals and traceable gemstones, stamped with our registered Port Louis hallmark.
+            </p>
+        </div>
+        <div class="strip-actions">
+            <a href="collections.html" class="banner-btn primary-teal-btn">Inspect Full Archive</a>
+            <a href="atelier.html" class="banner-btn secondary-cream-btn">Book Salon Viewing</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-left">
+        <span class="footer-brand">Aurelia & Co.</span>
+        <span class="footer-sub">Made By Sham Geervan</span>
     </div>
-  </footer>
+
+    <div class="footer-right">
+        <p>© 2026 Aurelia & Co. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
 
   <script src="script.js"></script>
 </body>
