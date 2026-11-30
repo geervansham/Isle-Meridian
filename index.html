@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isle & Meridian | Indian Ocean Stays</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-bg">
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Isle & Meridian</a>
+    <div class="nav-links">
+      <a href="index.html" class="active-link">Directory</a>
+      <a href="about.html">Journal</a>
+      <a href="contact.html">Inquire</a>
+    </div>
+  </nav>
+
+  <main class="hero-container">
+    <div class="hero-content">
+      <span class="eyebrow">INDIAN OCEAN ARCHITECTURAL & COASTAL STAYS</span>
+      <h1 class="hero-title">CURATED SANCTUARIES OF THE SOUTH</h1>
+      <p class="hero-subtitle">
+        A field directory of timber pavilions, volcanic cliffside retreats, and restored heritage 
+        homes across Mauritius, Rodrigues, Réunion, and Seychelles. Filter by island or architectural 
+        setting to plan your next quiet escape.
+      </p>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search Mauritius, timber, coastal, Rodrigues..." onkeyup="filterStays()">
+        <button onclick="filterStays()" class="btn-search">Search</button>
+        <button onclick="resetFilters()" class="btn-clear">Reset</button>
+      </div>
+
+      <div class="filter-pills">
+        <button class="pill active-pill" onclick="setCategory('all', this)">All Stays</button>
+        <button class="pill" onclick="setCategory('Mauritius', this)">Mauritius</button>
+        <button class="pill" onclick="setCategory('Rodrigues', this)">Rodrigues</button>
+        <button class="pill" onclick="setCategory('Réunion', this)">Réunion</button>
+        <button class="pill" onclick="setCategory('Seychelles', this)">Seychelles</button>
+      </div>
+    </div>
+
+    <div id="results" class="results-grid container"></div>
+  </main>
+
+  <div id="stayModal" class="modal-overlay" onclick="closeModalOnBg(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">Close</button>
+      <img id="modalImg" src="" alt="Stay Preview">
+      <div class="modal-body">
+        <span id="modalLocation" class="card-tag"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+
+        <div class="modal-specs">
+          <div>
+            <strong>Architecture</strong>
+            <span id="modalStyle"></span>
+          </div>
+          <div>
+            <strong>Best Season</strong>
+            <span id="modalSeason"></span>
+          </div>
+          <div>
+            <strong>Nightly Rate</strong>
+            <span id="modalRateDisplay"></span>
+          </div>
+        </div>
+
+        <div class="rate-calculator">
+          <label for="nightsInput">Estimate Stay Cost (Nights):</label>
+          <div class="calc-row">
+            <input type="number" id="nightsInput" value="3" min="1" max="30" oninput="calculateStayTotal()">
+            <span id="totalCostOutput">Total: $0</span>
+          </div>
+        </div>
+
+        <a href="contact.html" class="btn-submit modal-cta">Request Availability</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Isle & Meridian — Indian Ocean Field Directory</span>
+      <span>Made by Sham Geervan</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
